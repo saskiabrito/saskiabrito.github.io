@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-1 - Lenguajes de Programación | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        
+        <a href="../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">2026-1 - Lenguajes de Programación</h1>
+<p class="doc-p">Índice de proyectos desarrollados durante el periodo <strong>2026-1</strong> en la asignatura <strong>Lenguajes de Programación</strong>.</p>
+<h2 class="doc-h2">Proyectos</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Proyecto</th><th>Tecnologías principales</th><th>Ficha local</th><th>Repositorio oficial</th></tr></thead><tbody><tr><td>Comparativa de lenguajes</td><td>C++, Python 3</td><td><a class="inline-link" href="./Comparativa%20de%20lenguajes/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/saskiabrito/TALLER1" target="_blank" rel="noopener noreferrer">saskiabrito/TALLER1 ↗</a></td></tr><tr><td>Ejercicio Integrador Prolog</td><td>SWI-Prolog</td><td><a class="inline-link" href="./Ejercicio%20Integrador%20Prolog/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/saskiabrito/ACTVIDADES-08-09-26" target="_blank" rel="noopener noreferrer">saskiabrito/ACTVIDADES-08-09-26 ↗</a></td></tr><tr><td>Ejercicio Laravel</td><td>PHP 8.2, Laravel 12, Fortify</td><td><a class="inline-link" href="./Ejercicio%20Laravel/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/saskiabrito/EjemploSeg" target="_blank" rel="noopener noreferrer">saskiabrito/EjemploSeg ↗</a></td></tr><tr><td>CRUD Android con SQLite</td><td>Java 11, Android SDK, SQLite</td><td><a class="inline-link" href="./CRUD%20Android%20con%20SQLite/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/saskiabrito/ANDROIDPROYECTO" target="_blank" rel="noopener noreferrer">saskiabrito/ANDROIDPROYECTO ↗</a></td></tr><tr><td>Sistema de Solicitudes Estudiantiles UEES</td><td>Laravel 12, PostgreSQL, SWI-Prolog</td><td><a class="inline-link" href="./Sistema%20de%20Solicitudes%20Estudiantiles%20UEES/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/sandbox-lab-david/proyecto-integrador" target="_blank" rel="noopener noreferrer">sandbox-lab-david/proyecto-integrador ↗</a></td></tr><tr><td>Juego 2D en Unity</td><td>C#, Unity 6 (URP 2D)</td><td><a class="inline-link" href="./Juego%202D%20en%20Unity/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/saskiabrito/My-project-1" target="_blank" rel="noopener noreferrer">saskiabrito/My-project-1 ↗</a></td></tr><tr><td>Juego 3D en Unity</td><td>C#, Unity 6 (URP 3D)</td><td><a class="inline-link" href="./Juego%203D%20en%20Unity/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/saskiabrito/My-project-3D" target="_blank" rel="noopener noreferrer">saskiabrito/My-project-3D ↗</a></td></tr><tr><td>PocketQuest (Juego 2D)</td><td>C#, Unity 6, LINQ, JSON</td><td><a class="inline-link" href="./PocketQuest%20Juego%202D/index.html">Ver ficha</a></td><td><a class="inline-link" href="https://github.com/saskiabrito/PROYECTO-PARCIAL-LENGUAJES" target="_blank" rel="noopener noreferrer">saskiabrito/PROYECTO-PARCIAL-LENGUAJES ↗</a></td></tr></tbody></table></div>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

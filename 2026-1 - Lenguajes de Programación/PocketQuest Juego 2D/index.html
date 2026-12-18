@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PocketQuest Juego 2D | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="../index.html" class="btn btn--ghost btn--sm">← Índice Materia</a>
+        <a href="../../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">PocketQuest (Juego 2D en Unity)</h1>
+<p class="doc-p">Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado</p>
+<h2 class="doc-h2">Equipo de trabajo</h2>
+<ul class="doc-list">
+<li><a class="inline-link" href="https://github.com/brichang625" target="_blank" rel="noopener noreferrer">Briana Chang ↗</a></li>
+<li><a class="inline-link" href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">Saskia Brito ↗</a></li>
+</ul>
+<h2 class="doc-h2">Capturas / Demo</h2>
+<figure class="doc-figure"><img src="docs/screenshots/main.png" alt="Vista principal" /><figcaption>Vista principal</figcaption></figure>
+<blockquote class="doc-quote"><a class="inline-link" href="https://github.com/saskiabrito/PROYECTO-PARCIAL-LENGUAJES" target="_blank" rel="noopener noreferrer">Repositorio oficial ↗</a></blockquote>
+<h2 class="doc-h2">Funcionalidad</h2>
+<ul class="doc-list">
+<li><span class="check-ok">✓</span> Arquitectura compartida y flujo de escenas: Menú principal (<code>MenuPrincipal</code>), <code>GameManager</code> persistente, <code>HUD</code> suscrito a eventos y pantalla de resultados (<code>EscenaFinal</code>) <a class="inline-link" href="https://github.com/saskiabrito/PROYECTO-PARCIAL-LENGUAJES/commit/0444eb0" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Nivel 1 (Ruinas y túneles): Deslizamiento, púas, recolección de 20 monedas (<code>CoinPickup</code> con <code>IRecolectable</code>), enemigos con máquina de estados (<code>PatrolEnemy</code>, <code>GuardEnemy</code>) y salida por tubo <a class="inline-link" href="https://github.com/saskiabrito/PROYECTO-PARCIAL-LENGUAJES/commit/3eacc9e" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Nivel 2 (Combate, reliquias y guardado JSON): Disparo, 3 reliquias (<code>RelicPickup</code>), 2 palancas/placas con corrutinas (<code>TimedRunePlate</code>), inventario con LINQ (<code>InventoryRegistry</code>), persistencia JSON (<code>SaveSystem</code>) e integración por PR <a class="inline-link" href="https://github.com/saskiabrito/PROYECTO-PARCIAL-LENGUAJES/commit/3b7b89e" target="_blank" rel="noopener noreferrer">PR #1 ↗</a></li>
+</ul>
+<h2 class="doc-h2">Tecnologías</h2>
+<p class="doc-p"><code>C# (.NET / LINQ)</code> | <code>Unity 6 (6000.6.9f1)</code> | <code>JSON (SaveSystem / savegame.json)</code> | <code>Git / GitHub (Ramas y Pull Requests)</code></p>
+<h2 class="doc-h2">Ejecución</h2>
+<pre class="modal__code"><code># Instrucciones paso a paso
+git clone https://github.com/saskiabrito/PROYECTO-PARCIAL-LENGUAJES.git
+cd PROYECTO-PARCIAL-LENGUAJES
+
+# 1. Abrir la carpeta del repositorio en Unity Hub (Unity 6000.6.9f1)
+# 2. Abrir Assets/Scenes/MenuPrincipal.unity
+# 3. Presionar Play y seleccionar Jugar (o Continuar si existe savegame.json)</code></pre>
+<h2 class="doc-h2">Métricas de Progreso</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody><tr><td>Commits totales</td><td>44</td></tr><tr><td>Issues/PRs fusionados</td><td>1/1</td></tr><tr><td>Cobertura de pruebas</td><td>N/A (pruebas funcionales manuales en Unity)</td></tr><tr><td>Última actualización</td><td>2026-12-15</td></tr></tbody></table></div>
+<h2 class="doc-h2">Reflexión y Aprendizajes</h2>
+<ul class="doc-list">
+<li>Habilidades desarrolladas: Trabajo colaborativo con ramas (<code>ESTUDIANTE-A</code>, <code>ESTUDIANTE-B</code>, <code>integracionpocketquest</code>) y Pull Requests, diseño orientado a objetos en C# y serialización JSON con manejo de excepciones.</li>
+<li>Qué funcionó bien: Definir un núcleo compartido (<code>Assets/Scripts/Comun</code>) con interfaces (<code>IRecolectable</code>), eventos en <code>GameManager</code> y un registro con LINQ permitió desarrollar ambos niveles en paralelo e integrarlos limpiamente.</li>
+<li>Qué se podría mejorar: Añadir pruebas unitarias automatizadas en Unity Test Runner para <code>InventoryRegistry</code> y <code>SaveSystem</code>, y etiquetar versiones (<code>v0.5-beta</code>, <code>v1.0-release</code>) en Git.</li>
+<li>Conceptos clave aplicados de la materia: Encapsulamiento, herencia y polimorfismo, interfaces, enumeraciones y máquinas de estado, delegados y eventos, corrutinas, colecciones genéricas, expresiones lambda/LINQ y manejo de excepciones (<code>try/catch</code>).</li>
+</ul>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

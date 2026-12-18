@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego 2D en Unity | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="../index.html" class="btn btn--ghost btn--sm">← Índice Materia</a>
+        <a href="../../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">Juego 2D en Unity</h1>
+<p class="doc-p">Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado</p>
+<h2 class="doc-h2">Equipo de trabajo</h2>
+<ul class="doc-list">
+<li><a class="inline-link" href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">Saskia Brito ↗</a></li>
+<li><a class="inline-link" href="https://github.com/becerrallan" target="_blank" rel="noopener noreferrer">Allan Becerra ↗</a></li>
+</ul>
+<h2 class="doc-h2">Capturas / Demo</h2>
+<figure class="doc-figure"><img src="docs/screenshots/main.png" alt="Vista principal" /><figcaption>Vista principal</figcaption></figure>
+<figure class="doc-figure"><img src="docs/screenshots/gameplay.png" alt="Gameplay en nivel" /><figcaption>Gameplay en nivel</figcaption></figure>
+<blockquote class="doc-quote"><a class="inline-link" href="https://github.com/saskiabrito/My-project-1" target="_blank" rel="noopener noreferrer">Repositorio oficial ↗</a></blockquote>
+<h2 class="doc-h2">Funcionalidad</h2>
+<ul class="doc-list">
+<li><span class="check-ok">✓</span> Movimiento 2D y físicas de entorno: Desplazamiento, salto, escaleras (<code>Ladder</code>), zonas de agua (<code>Water</code>) y cámara con seguimiento suave y límites (<code>CameraFollow2D</code>) <a class="inline-link" href="https://github.com/saskiabrito/My-project-1/commit/c3d16ed" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Sistema de salud, enemigos y objetos: Gestión de corazones con invulnerabilidad temporal (<code>Salud</code>), patrullaje de enemigos (<code>EnemyPatrol</code>), coleccionables (<code>Collectible</code>) y curación/daño (<code>ModificadorVida</code>) <a class="inline-link" href="https://github.com/saskiabrito/My-project-1/commit/109b935" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Flujo de partida y UI: Control centralizado en <code>GameManager</code> con puntaje, HUD de corazones, meta de nivel (<code>Meta</code>), audio 2D y pantallas de Victoria y Game Over <a class="inline-link" href="https://github.com/saskiabrito/My-project-1/commit/9762805" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+</ul>
+<h2 class="doc-h2">Tecnologías</h2>
+<p class="doc-p"><code>C#</code> | <code>Unity 6 (6000.6.10f1) / URP 2D / TextMeshPro</code> | <code>N/A (estado en memoria)</code> | <code>Git / GitHub</code></p>
+<h2 class="doc-h2">Ejecución</h2>
+<pre class="modal__code"><code># Instrucciones paso a paso
+git clone https://github.com/saskiabrito/My-project-1.git
+cd My-project-1
+
+# 1. Abrir la carpeta My-project-1 desde Unity Hub (Unity 6000.6.10f1)
+# 2. Cargar la escena Assets/Scenes/SampleScene.unity
+# 3. Presionar Play en el editor de Unity</code></pre>
+<h2 class="doc-h2">Métricas de Progreso</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody><tr><td>Commits totales</td><td>5</td></tr><tr><td>Issues/PRs fusionados</td><td>0/0</td></tr><tr><td>Cobertura de pruebas</td><td>N/A (pruebas manuales en editor Unity)</td></tr><tr><td>Última actualización</td><td>2026-12-05</td></tr></tbody></table></div>
+<h2 class="doc-h2">Reflexión y Aprendizajes</h2>
+<ul class="doc-list">
+<li>Habilidades desarrolladas: Programación orientada a componentes en C# para videojuegos 2D, manejo de colisiones y triggers (<code>OnTriggerEnter2D</code>, <code>OnCollisionEnter2D</code>), corrutinas para efectos visuales y control de animaciones.</li>
+<li>Qué funcionó bien: La modularización en scripts independientes (<code>PlayerMovement</code>, <code>Salud</code>, <code>EnemyPatrol</code>, <code>GameManager</code>) facilitó depurar errores de escena y ajustar físicas de escaleras y agua sin romper el resto del juego.</li>
+<li>Qué se podría mejorar: Desacoplar la comunicación entre <code>Salud</code>/<code>Collectible</code> y <code>GameManager</code> usando eventos de C# en lugar de llamadas directas al singleton, y añadir múltiples escenas o niveles.</li>
+<li>Conceptos clave aplicados de la materia: Programación orientada a objetos, programación dirigida por eventos del ciclo de vida de Unity (<code>Awake</code>, <code>Start</code>, <code>Update</code>, <code>FixedUpdate</code>) y corrutinas (<code>IEnumerator</code>).</li>
+</ul>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

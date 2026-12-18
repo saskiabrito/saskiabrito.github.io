@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Solicitudes Estudiantiles UEES | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="../index.html" class="btn btn--ghost btn--sm">← Índice Materia</a>
+        <a href="../../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">Sistema de Solicitudes Estudiantiles UEES</h1>
+<p class="doc-p">Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado</p>
+<h2 class="doc-h2">Equipo de trabajo</h2>
+<ul class="doc-list">
+<li><a class="inline-link" href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">Saskia Brito ↗</a> (Grupo 4 · Puente HTTP Laravel–Prolog)</li>
+<li><a class="inline-link" href="https://github.com/AlexGamerylo" target="_blank" rel="noopener noreferrer">Jeremy Llerena ↗</a> (Grupo 4 · Interfaz del chatbot)</li>
+<li><a class="inline-link" href="https://github.com/mchavez23MC" target="_blank" rel="noopener noreferrer">Mateo Chávez ↗</a> (Grupo 4 · Integración Laravel y catálogo)</li>
+<li><a class="inline-link" href="https://github.com/becerrallan" target="_blank" rel="noopener noreferrer">Allan Becerra ↗</a> (Grupo 4 · API del chatbot y validación Prolog)</li>
+<li><a class="inline-link" href="https://github.com/BryanGrogan24" target="_blank" rel="noopener noreferrer">Bryan Grogan ↗</a> (Grupo 4 · Base de conocimiento Prolog)</li>
+<li>Proyecto colaborativo de 4 grupos (Administración académica, Portal del estudiante, Revisión y Consejo, y Chatbot con Prolog)</li>
+</ul>
+<h2 class="doc-h2">Capturas / Demo</h2>
+<figure class="doc-figure"><img src="docs/screenshots/main.png" alt="Vista principal" /><figcaption>Vista principal</figcaption></figure>
+<blockquote class="doc-quote"><a class="inline-link" href="https://github.com/sandbox-lab-david/proyecto-integrador" target="_blank" rel="noopener noreferrer">Repositorio oficial ↗</a></blockquote>
+<h2 class="doc-h2">Funcionalidad</h2>
+<ul class="doc-list">
+<li><span class="check-ok">✓</span> Administración académica y Portal del estudiante: Gestión de facultades, carreras, mallas, importación SIAC desde Excel, formulario de 4 pasos y generación de solicitudes en Word/PDF <a class="inline-link" href="https://github.com/sandbox-lab-david/proyecto-integrador/commit/817f0d2" target="_blank" rel="noopener noreferrer">PR #46 ↗</a></li>
+<li><span class="check-ok">✓</span> Revisión de facultad y Consejo Académico: Bandejas por rol (<code>asistente</code>, <code>director</code>, <code>consulta</code>), flujo de estados e historial, generación de agendas y registro de resoluciones <a class="inline-link" href="https://github.com/sandbox-lab-david/proyecto-integrador/commit/577576f" target="_blank" rel="noopener noreferrer">PR #52 ↗</a></li>
+<li><span class="check-ok">✓</span> Chatbot y motor de reglas en Prolog (Grupo 4): Base de conocimiento de 20 trámites, verificación previa de requisitos/documentos y puente HTTP seguro entre Laravel y SWI-Prolog <a class="inline-link" href="https://github.com/sandbox-lab-david/proyecto-integrador/commit/a6c1b45" target="_blank" rel="noopener noreferrer">PR #29 ↗</a></li>
+</ul>
+<h2 class="doc-h2">Tecnologías</h2>
+<p class="doc-p"><code>PHP 8.2+ / SWI-Prolog / JavaScript</code> | <code>Laravel 12 / Breeze / Tailwind CSS / PhpWord / Laravel Excel</code> | <code>PostgreSQL</code> | <code>Git / GitHub (Ramas por grupo, PRs, PHPUnit)</code></p>
+<h2 class="doc-h2">Ejecución</h2>
+<pre class="modal__code"><code># Instrucciones paso a paso
+git clone https://github.com/sandbox-lab-david/proyecto-integrador.git
+cd proyecto-integrador
+git checkout develop
+
+# Instalación de dependencias y base de datos PostgreSQL
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate:fresh --seed
+npm run build
+
+# Levantar Laravel (y en otra terminal el servidor Prolog según docs/instalacion/servidor-prolog.md)
+composer run dev</code></pre>
+<h2 class="doc-h2">Métricas de Progreso</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody><tr><td>Commits totales</td><td>49</td></tr><tr><td>Issues/PRs fusionados</td><td>47/47</td></tr><tr><td>Cobertura de pruebas</td><td>72 suites de prueba (PHPUnit Feature/Unit y pruebas Prolog)</td></tr><tr><td>Última actualización</td><td>2026-11-26</td></tr></tbody></table></div>
+<h2 class="doc-h2">Reflexión y Aprendizajes</h2>
+<ul class="doc-list">
+<li>Habilidades desarrolladas: Integración multiparadigma (Laravel/PHP + SWI-Prolog vía HTTP), diseño de contratos de API con autenticación por clave, manejo de límites/errores de red y trabajo coordinado entre 4 equipos mediante Pull Requests.</li>
+<li>Qué funcionó bien: Definir contratos claros entre el backend Laravel y el servidor Prolog (<code>servidor.pl</code> / <code>HttpPrologClient</code>) junto con pruebas automatizadas (<code>HttpPrologClientTest</code>, <code>PrologServiceTest</code>) evitó regresiones al integrar con los demás grupos.</li>
+<li>Qué se podría mejorar: Medir la cobertura porcentual exacta con Xdebug/PCOV en CI (GitHub Actions) y publicar una instancia demo accesible en línea.</li>
+<li>Conceptos clave aplicados de la materia: Integración entre paradigmas (orientado a objetos en PHP y programación lógica en Prolog), contratos de comunicación HTTP/JSON, seguridad en APIs y pruebas automatizadas.</li>
+</ul>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saskia Brito | Portafolio Académico</title>
+  <meta
+    name="description"
+    content="Portafolio académico de Saskia Brito (UEES). Proyectos de Lenguajes de Programación: Laravel, SWI-Prolog, Unity 2D/3D, Android SQLite, C++ y Python."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#inicio" class="brand" aria-label="Inicio del portafolio">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav__link">Inicio</a>
+        <a href="#proyectos" class="nav__link">Proyectos</a>
+        <a href="#habilidades" class="nav__link">Tecnologías</a>
+        <a href="#trayectoria" class="nav__link">Trayectoria</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button
+          id="themeToggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Cambiar tema claro u oscuro"
+          title="Cambiar tema"
+        >
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a
+          href="https://github.com/saskiabrito"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--outline btn--sm"
+        >
+          GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="pill-tag">
+            <span class="pill-tag__dot"></span>
+            UEES · Periodo 2026-1 · Lenguajes de Programación
+          </div>
+          <h1 class="hero__title">
+            Portafolio Técnico de <span class="gradient-text">Saskia Brito</span>
+          </h1>
+          <p class="hero__subtitle">
+            Compilación documentada de proyectos académicos en múltiples paradigmas:
+            sistemas web con <strong>Laravel y SWI-Prolog</strong>, videojuegos en
+            <strong>Unity (C#)</strong>, aplicaciones móviles en <strong>Android (Java/SQLite)</strong>
+            y fundamentos en <strong>C++ y Python</strong>.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#proyectos" class="btn btn--primary">
+              Explorar Proyectos
+            </a>
+            <a
+              href="./2026-1%20-%20Lenguajes%20de%20Programaci%C3%B3n/index.html"
+              class="btn btn--ghost"
+            >
+              Índice de la Materia
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__panel" aria-label="Resumen del portafolio">
+          <div class="panel-header">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--amber"></span>
+            <span class="dot dot--green"></span>
+            <span class="panel-header__title">portfolio-metrics.json</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-card__value">8</span>
+              <span class="stat-card__label">Proyectos documentados</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">110</span>
+              <span class="stat-card__label">Commits registrados</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">6</span>
+              <span class="stat-card__label">Lenguajes aplicados</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__value">48</span>
+              <span class="stat-card__label">Pull Requests integrados</span>
+            </div>
+          </div>
+          <div class="panel-footer">
+            <span>Repositorio central:</span>
+            <a
+              href="https://github.com/saskiabrito/saskiabrito.github.io"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              saskiabrito/saskiabrito.github.io ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">2026-1 · Lenguajes de Programación</span>
+            <h2 class="section-title">Proyectos Realizados</h2>
+          </div>
+          <p class="section-desc">
+            Cada tarjeta enlaza a la ficha técnica estandarizada (`README.md`) y al repositorio independiente del proyecto.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filters" role="tablist" aria-label="Filtrar proyectos por categoría">
+            <button class="filter-btn is-active" data-filter="all" type="button">Todos (8)</button>
+            <button class="filter-btn" data-filter="web" type="button">Web &amp; Backend</button>
+            <button class="filter-btn" data-filter="games" type="button">Videojuegos (Unity)</button>
+            <button class="filter-btn" data-filter="mobile" type="button">Móvil (Android)</button>
+            <button class="filter-btn" data-filter="logic" type="button">Lógica &amp; Fundamentos</button>
+          </div>
+
+          <div class="search-wrap">
+            <input
+              id="projectSearch"
+              type="search"
+              class="search-input"
+              placeholder="Buscar por nombre o tecnología (ej. Prolog, Unity, Laravel)..."
+              aria-label="Buscar proyectos"
+            />
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+        <p id="emptyState" class="empty-state" hidden>
+          No se encontraron proyectos con ese filtro o término de búsqueda.
+        </p>
+      </div>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section id="habilidades" class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Stack &amp; Paradigmas</span>
+            <h2 class="section-title">Tecnologías Aplicadas</h2>
+          </div>
+          <p class="section-desc">
+            Herramientas, lenguajes y metodologías utilizadas a lo largo de la asignatura.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Lenguajes y Paradigmas</h3>
+            <p>Imperativo, orientado a objetos, lógico y declarativo.</p>
+            <div class="chips">
+              <span class="chip">C# (.NET / LINQ)</span>
+              <span class="chip">Java 11</span>
+              <span class="chip">PHP 8.2</span>
+              <span class="chip">SWI-Prolog</span>
+              <span class="chip">Python 3</span>
+              <span class="chip">C++</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Frameworks y Motores</h3>
+            <p>Desarrollo web full-stack, interfaces móviles y videojuegos.</p>
+            <div class="chips">
+              <span class="chip">Laravel 12</span>
+              <span class="chip">Laravel Fortify &amp; Breeze</span>
+              <span class="chip">Unity 6 (URP 2D/3D)</span>
+              <span class="chip">Android SDK</span>
+              <span class="chip">Tailwind CSS</span>
+              <span class="chip">Blade</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Datos y Arquitectura</h3>
+            <p>Modelado relacional, persistencia local y contratos de API.</p>
+            <div class="chips">
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">Eloquent ORM</span>
+              <span class="chip">JSON (SaveSystem)</span>
+              <span class="chip">HTTP / REST</span>
+              <span class="chip">MVC</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <h3>Calidad y Versionado</h3>
+            <p>Flujo colaborativo basado en estándares de industria.</p>
+            <div class="chips">
+              <span class="chip">Git &amp; GitHub</span>
+              <span class="chip">Ramas &amp; Pull Requests</span>
+              <span class="chip">PHPUnit / Pest</span>
+              <span class="chip">Pruebas Prolog</span>
+              <span class="chip">Documentación Markdown</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Evolución 2026-1</span>
+            <h2 class="section-title">Línea de Progreso</h2>
+          </div>
+          <p class="section-desc">
+            Recorrido cronológico desde los primeros talleres hasta la integración de sistemas completos.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__date">Septiembre 2026</span>
+            <div class="timeline__body">
+              <h3>Fundamentos y Paradigma Lógico</h3>
+              <p>
+                Comparativa de rendimiento y sintaxis entre C++ y Python (<code>TALLER1</code>), seguida de modelado declarativo, recursividad y manejo de listas en SWI-Prolog (<code>ACTVIDADES-08-09-26</code>).
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date">Octubre – Noviembre 2026</span>
+            <div class="timeline__body">
+              <h3>Desarrollo Web MVC, Móvil Nativo e Integración UEES</h3>
+              <p>
+                Relaciones N:M y autenticación en Laravel (<code>EjemploSeg</code>), CRUD con SQLite en Android (<code>ANDROIDPROYECTO</code>) y puente HTTP seguro entre Laravel y SWI-Prolog en el proyecto integrador de 4 grupos (<code>proyecto-integrador</code>).
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date">Diciembre 2026</span>
+            <div class="timeline__body">
+              <h3>Videojuegos en Unity y Arquitectura POO</h3>
+              <p>
+                Prototipos 2D y 3D en Unity 6 (<code>My-project-1</code>, <code>My-project-3D</code>) culminando en <strong>PocketQuest</strong> (<code>PROYECTO-PARCIAL-LENGUAJES</code>) con eventos, interfaces, corrutinas, LINQ y guardado JSON.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>Saskia Brito</strong> · Portafolio Académico UEES (2026-1)
+      </div>
+      <div class="footer__links">
+        <a href="./2026-1%20-%20Lenguajes%20de%20Programaci%C3%B3n/index.html">Índice de la Materia</a>
+        <a href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/saskiabrito/saskiabrito.github.io" target="_blank" rel="noopener noreferrer">Código del Portafolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALLE -->
+  <div id="projectModal" class="modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" aria-label="Cerrar detalle" data-close-modal>✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

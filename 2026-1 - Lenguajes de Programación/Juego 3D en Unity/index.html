@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego 3D en Unity | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="../index.html" class="btn btn--ghost btn--sm">← Índice Materia</a>
+        <a href="../../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">Juego 3D en Unity</h1>
+<p class="doc-p">Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado</p>
+<h2 class="doc-h2">Equipo de trabajo</h2>
+<ul class="doc-list">
+<li><a class="inline-link" href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">Saskia Brito ↗</a></li>
+</ul>
+<h2 class="doc-h2">Capturas / Demo</h2>
+<figure class="doc-figure"><img src="docs/screenshots/main.png" alt="Vista principal" /><figcaption>Vista principal</figcaption></figure>
+<figure class="doc-figure"><img src="docs/screenshots/gameover.png" alt="Pantalla de Game Over" /><figcaption>Pantalla de Game Over</figcaption></figure>
+<blockquote class="doc-quote"><a class="inline-link" href="https://github.com/saskiabrito/My-project-3D" target="_blank" rel="noopener noreferrer">Repositorio oficial ↗</a></blockquote>
+<h2 class="doc-h2">Funcionalidad</h2>
+<ul class="doc-list">
+<li><span class="check-ok">✓</span> Control del vehículo y dificultad progresiva: Conducción manual (<code>W/A/S/D</code> o flechas) con incremento progresivo de velocidad según la distancia recorrida y detección de volcadura o caída (<code>PlayerController</code>) <a class="inline-link" href="https://github.com/saskiabrito/My-project-3D/commit/02f5211" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Generación y limpieza infinita: Carretera infinita (<code>InfiniteRoad</code>), aparición dinámica de obstáculos con físicas continuas (<code>ObstacleSpawner</code>) y destrucción automática al quedar atrás (<code>ObstacleCleanup</code>) <a class="inline-link" href="https://github.com/saskiabrito/My-project-3D/commit/8d6b5dd" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Puntuación, récord persistente y UI: Cálculo de metros recorridos, guardado local del récord con <code>PlayerPrefs</code>, panel de Game Over y reinicio de escena (<code>GameManager</code>) <a class="inline-link" href="https://github.com/saskiabrito/My-project-3D/commit/8d6b5dd" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+</ul>
+<h2 class="doc-h2">Tecnologías</h2>
+<p class="doc-p"><code>C#</code> | <code>Unity 6 (6000.6.10f1) / URP 3D / TextMeshPro</code> | <code>PlayerPrefs (almacenamiento local)</code> | <code>Git / GitHub</code></p>
+<h2 class="doc-h2">Ejecución</h2>
+<pre class="modal__code"><code># Instrucciones paso a paso
+git clone https://github.com/saskiabrito/My-project-3D.git
+cd My-project-3D
+
+# 1. Abrir la carpeta My-project-3D desde Unity Hub (Unity 6000.6.10f1)
+# 2. Abrir la escena Assets/Scenes/Prototype 1.unity
+# 3. Presionar Play en el editor de Unity</code></pre>
+<h2 class="doc-h2">Métricas de Progreso</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody><tr><td>Commits totales</td><td>3</td></tr><tr><td>Issues/PRs fusionados</td><td>0/0</td></tr><tr><td>Cobertura de pruebas</td><td>N/A (pruebas manuales en editor Unity)</td></tr><tr><td>Última actualización</td><td>2026-12-10</td></tr></tbody></table></div>
+<h2 class="doc-h2">Reflexión y Aprendizajes</h2>
+<ul class="doc-list">
+<li>Habilidades desarrolladas: Programación de mecánicas 3D en C#, uso de físicas con <code>Rigidbody</code>, detección continua de colisiones, instanciación dinámica de prefabs y persistencia básica con <code>PlayerPrefs</code>.</li>
+<li>Qué funcionó bien: La combinación de <code>InfiniteRoad</code> con <code>ObstacleCleanup</code> permite mantener la partida infinita sin acumular objetos en memoria, y la curva de velocidad progresiva mantiene el reto constante.</li>
+<li>Qué se podría mejorar: Usar Object Pooling para reciclar los obstáculos en vez de instanciar y destruir constantemente, y reemplazar <code>transform.Translate</code> por movimiento basado en físicas (<code>Rigidbody.MovePosition</code>).</li>
+<li>Conceptos clave aplicados de la materia: Programación orientada a objetos, encapsulamiento mediante <code>[SerializeField]</code> y propiedades de solo lectura, gestión de memoria de objetos en tiempo real y ciclos de ejecución en Unity.</li>
+</ul>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio Integrador Prolog | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="../index.html" class="btn btn--ghost btn--sm">← Índice Materia</a>
+        <a href="../../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">Ejercicio Integrador Prolog</h1>
+<p class="doc-p">Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado</p>
+<h2 class="doc-h2">Equipo de trabajo</h2>
+<ul class="doc-list">
+<li><a class="inline-link" href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">Saskia Brito ↗</a></li>
+</ul>
+<h2 class="doc-h2">Capturas / Demo</h2>
+<figure class="doc-figure"><img src="docs/screenshots/main.png" alt="Vista principal" /><figcaption>Vista principal</figcaption></figure>
+<blockquote class="doc-quote"><a class="inline-link" href="https://github.com/saskiabrito/ACTVIDADES-08-09-26" target="_blank" rel="noopener noreferrer">Repositorio oficial ↗</a></blockquote>
+<h2 class="doc-h2">Funcionalidad</h2>
+<ul class="doc-list">
+<li><span class="check-ok">✓</span> Base de conocimiento RPG: Definición de hechos para personajes, misiones, inventarios, objetos requeridos y armas (<code>commit1.pl</code>) <a class="inline-link" href="https://github.com/saskiabrito/ACTVIDADES-08-09-26/commit/e340e79" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Reglas aritméticas y recursivas: Cálculo de XP para subir de nivel, vida restante, factorial, <code>xp_acumulada/2</code> y <code>dano_acumulado/2</code> <a class="inline-link" href="https://github.com/saskiabrito/ACTVIDADES-08-09-26/commit/5141c51" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Consultas relacionales, listas y texto: Comparaciones (<code>=:=</code>, <code>\==</code>, <code>&gt;</code>), manejo de listas con <code>member/2</code> y <code>append/3</code> (<code>fusionar_equipo/3</code>), y generación de reportes narrativos (<code>generar_reporte/3</code>) <a class="inline-link" href="https://github.com/saskiabrito/ACTVIDADES-08-09-26/commit/5141c51" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+</ul>
+<h2 class="doc-h2">Tecnologías</h2>
+<p class="doc-p"><code>Prolog (SWI-Prolog)</code> | <code>Programación Lógica</code> | <code>Base de hechos y reglas</code> | <code>Git / GitHub</code></p>
+<h2 class="doc-h2">Ejecución</h2>
+<pre class="modal__code"><code># Instrucciones paso a paso
+git clone https://github.com/saskiabrito/ACTVIDADES-08-09-26.git
+cd ACTVIDADES-08-09-26
+
+# Cargar la base de conocimiento en SWI-Prolog
+swipl -s commit1.pl
+# Ejemplo de consulta dentro de swipl:
+# ?- generar_reporte('Elara', m2, Msg).</code></pre>
+<h2 class="doc-h2">Métricas de Progreso</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody><tr><td>Commits totales</td><td>2</td></tr><tr><td>Issues/PRs fusionados</td><td>0/0</td></tr><tr><td>Cobertura de pruebas</td><td>N/A (consultas interactivas en SWI-Prolog)</td></tr><tr><td>Última actualización</td><td>2026-09-15</td></tr></tbody></table></div>
+<h2 class="doc-h2">Reflexión y Aprendizajes</h2>
+<ul class="doc-list">
+<li>Habilidades desarrolladas: Modelado declarativo mediante hechos y reglas, uso de recursividad en lugar de bucles imperativos y manipulación de listas mediante unificación.</li>
+<li>Qué funcionó bien: La combinación de reglas de validación (<code>puede_aceptar/2</code>, <code>tiene_requerido/2</code>) con generación de mensajes mediante <code>atomic_list_concat/3</code> en un dominio de RPG fácil de probar.</li>
+<li>Qué se podría mejorar: Separar las consultas de prueba (<code>?- ...</code>) del archivo de reglas para evitar que se ejecuten al cargar el módulo, y unificar los archivos iniciales (<code>act2</code>, <code>commit1</code>) bajo extensión <code>.pl</code> estándar.</li>
+<li>Conceptos clave aplicados de la materia: Paradigma lógico, unificación, backtracking, diferenciación entre operadores de unificación (<code>=</code>), equivalencia estructural (<code>==</code>, <code>\==</code>) y evaluación aritmética (<code>is</code>, <code>=:=</code>).</li>
+</ul>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

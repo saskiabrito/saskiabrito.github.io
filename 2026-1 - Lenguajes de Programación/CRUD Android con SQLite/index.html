@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD Android con SQLite | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="../index.html" class="btn btn--ghost btn--sm">← Índice Materia</a>
+        <a href="../../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">CRUD Android con SQLite</h1>
+<p class="doc-p">Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado</p>
+<h2 class="doc-h2">Equipo de trabajo</h2>
+<ul class="doc-list">
+<li><a class="inline-link" href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">Saskia Brito ↗</a></li>
+</ul>
+<h2 class="doc-h2">Capturas / Demo</h2>
+<figure class="doc-figure"><img src="docs/screenshots/main.png" alt="Vista principal" /><figcaption>Vista principal</figcaption></figure>
+<figure class="doc-figure"><img src="docs/screenshots/listado.png" alt="Listado de registros en tabla dinámica" /><figcaption>Listado de registros en tabla dinámica</figcaption></figure>
+<blockquote class="doc-quote"><a class="inline-link" href="https://github.com/saskiabrito/ANDROIDPROYECTO" target="_blank" rel="noopener noreferrer">Repositorio oficial ↗</a></blockquote>
+<h2 class="doc-h2">Funcionalidad</h2>
+<ul class="doc-list">
+<li><span class="check-ok">✓</span> Esquema y conexión SQLite: Definición del contrato (<code>FeeReaderContract</code>) y gestor de base de datos (<code>FeeReaderDbHelper</code>) para la tabla <code>persona</code> en <code>Ejemplo.db</code> <a class="inline-link" href="https://github.com/saskiabrito/ANDROIDPROYECTO/commit/ed92c02" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Operaciones CRUD completas: Registro (<code>guardar</code>), consulta por ID (<code>buscar</code>), edición (<code>actualizar</code>) y eliminación (<code>eliminar</code>) con validaciones y mensajes <code>Toast</code> en <code>MainActivity</code> <a class="inline-link" href="https://github.com/saskiabrito/ANDROIDPROYECTO/commit/5d7079e" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Listado en tabla dinámica: Pantalla <code>Listado</code> con componente <code>DynamicTable</code> para renderizar filas con estilos alternados desde un <code>Cursor</code> SQLite <a class="inline-link" href="https://github.com/saskiabrito/ANDROIDPROYECTO/commit/5d7079e" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+</ul>
+<h2 class="doc-h2">Tecnologías</h2>
+<p class="doc-p"><code>Java 11</code> | <code>Android SDK (AppCompat, Material, ConstraintLayout)</code> | <code>SQLite (SQLiteOpenHelper)</code> | <code>Gradle (Kotlin DSL)</code></p>
+<h2 class="doc-h2">Ejecución</h2>
+<pre class="modal__code"><code># Instrucciones paso a paso
+git clone https://github.com/saskiabrito/ANDROIDPROYECTO.git
+cd ANDROIDPROYECTO
+
+# Abrir el proyecto en Android Studio o compilar con Gradle Wrapper
+./gradlew assembleDebug</code></pre>
+<h2 class="doc-h2">Métricas de Progreso</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody><tr><td>Commits totales</td><td>2</td></tr><tr><td>Issues/PRs fusionados</td><td>0/0</td></tr><tr><td>Cobertura de pruebas</td><td>0% (dependencias JUnit/Espresso configuradas, sin tests escritos)</td></tr><tr><td>Última actualización</td><td>2026-11-12</td></tr></tbody></table></div>
+<h2 class="doc-h2">Reflexión y Aprendizajes</h2>
+<ul class="doc-list">
+<li>Habilidades desarrolladas: Desarrollo móvil nativo en Android con Java, persistencia local mediante <code>SQLiteOpenHelper</code>, consultas parametrizadas (<code>?</code>) y construcción dinámica de vistas (<code>TableLayout</code>).</li>
+<li>Qué funcionó bien: La separación entre el contrato de base de datos (<code>FeeReaderContract</code>), el helper (<code>FeeReaderDbHelper</code>), la lógica de UI (<code>MainActivity</code> / <code>Listado</code>) y el renderizado reutilizable (<code>DynamicTable</code>).</li>
+<li>Qué se podría mejorar: Usar <code>RecyclerView</code> en lugar de <code>TableLayout</code> para listas extensas, manejar operaciones de base de datos fuera del hilo principal y añadir pruebas unitarias/instrumentadas con JUnit y Espresso.</li>
+<li>Conceptos clave aplicados de la materia: Programación orientada a objetos en Java, ciclo de vida de actividades (<code>onCreate</code>, <code>onDestroy</code>), manejo de recursos con <code>try-with-resources</code> y persistencia relacional embebida.</li>
+</ul>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>

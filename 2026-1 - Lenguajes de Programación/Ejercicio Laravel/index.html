@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio Laravel | Saskia Brito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="../../index.html" class="brand">
+        <span class="brand__mark">SB</span>
+        <span class="brand__text">
+          <strong>Saskia Brito</strong>
+          <small>Portafolio Académico</small>
+        </span>
+      </a>
+      <div class="topbar__actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a href="../index.html" class="btn btn--ghost btn--sm">← Índice Materia</a>
+        <a href="../../index.html" class="btn btn--outline btn--sm">← Inicio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container doc-container">
+      <h1 class="doc-title">Ejercicio Laravel (Gestión de Personas e Intereses)</h1>
+<p class="doc-p">Materia: Lenguajes de Programación | Periodo: 2026-1 | Estado: Completado</p>
+<h2 class="doc-h2">Equipo de trabajo</h2>
+<ul class="doc-list">
+<li><a class="inline-link" href="https://github.com/saskiabrito" target="_blank" rel="noopener noreferrer">Saskia Brito ↗</a></li>
+</ul>
+<h2 class="doc-h2">Capturas / Demo</h2>
+<figure class="doc-figure"><img src="docs/screenshots/main.png" alt="Vista principal" /><figcaption>Vista principal</figcaption></figure>
+<figure class="doc-figure"><img src="docs/screenshots/personas.png" alt="Registro de personas e intereses" /><figcaption>Registro de personas e intereses</figcaption></figure>
+<figure class="doc-figure"><img src="docs/screenshots/usuarios.png" alt="Gestión de usuarios" /><figcaption>Gestión de usuarios</figcaption></figure>
+<blockquote class="doc-quote"><a class="inline-link" href="https://github.com/saskiabrito/EjemploSeg" target="_blank" rel="noopener noreferrer">Repositorio oficial ↗</a></blockquote>
+<h2 class="doc-h2">Funcionalidad</h2>
+<ul class="doc-list">
+<li><span class="check-ok">✓</span> Autenticación y seguridad de usuarios: Registro, login, recuperación de contraseña y soporte de doble factor con Laravel Fortify <a class="inline-link" href="https://github.com/saskiabrito/EjemploSeg/commit/6d454e6" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Modelo relacional N:M (<code>Persona</code> – <code>Interes</code>): Migraciones, tabla pivote <code>interes_persona</code>, formularios Blade y validación en <code>PersonaController</code> e <code>InteresController</code> <a class="inline-link" href="https://github.com/saskiabrito/EjemploSeg/commit/0c1b64e" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+<li><span class="check-ok">✓</span> Panel de control y listado de usuarios: Rutas protegidas por middleware <code>auth</code>, <code>DashboardController</code> con métricas totales y vista <code>usuarios.index</code> <a class="inline-link" href="https://github.com/saskiabrito/EjemploSeg/commit/516d2fa" target="_blank" rel="noopener noreferrer">Commit ↗</a></li>
+</ul>
+<h2 class="doc-h2">Tecnologías</h2>
+<p class="doc-p"><code>PHP 8.2+</code> | <code>Laravel 12 / Fortify / Blade / Tailwind CSS</code> | <code>SQLite / MySQL</code> | <code>Composer / Vite</code></p>
+<h2 class="doc-h2">Ejecución</h2>
+<pre class="modal__code"><code># Instrucciones paso a paso
+git clone https://github.com/saskiabrito/EjemploSeg.git
+cd EjemploSeg
+
+# Instalación de dependencias y base de datos
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+
+# Ejecución en desarrollo
+npm run build
+php artisan serve</code></pre>
+<h2 class="doc-h2">Métricas de Progreso</h2>
+<div class="table-wrap"><table class="doc-table"><thead><tr><th>Indicador</th><th>Valor</th></tr></thead><tbody><tr><td>Commits totales</td><td>4</td></tr><tr><td>Issues/PRs fusionados</td><td>0/0</td></tr><tr><td>Cobertura de pruebas</td><td>0% (Pest configurado, sin pruebas personalizadas)</td></tr><tr><td>Última actualización</td><td>2026-10-01</td></tr></tbody></table></div>
+<h2 class="doc-h2">Reflexión y Aprendizajes</h2>
+<ul class="doc-list">
+<li>Habilidades desarrolladas: Desarrollo web full-stack con arquitectura MVC en Laravel, definición de migraciones y relaciones Eloquent <code>belongsToMany</code>, y protección de rutas mediante middleware de autenticación.</li>
+<li>Qué funcionó bien: La integración rápida de autenticación con Fortify y el uso de <code>Route::resource</code> junto con validación del lado del servidor antes de persistir relaciones en la tabla pivote.</li>
+<li>Qué se podría mejorar: Completar los métodos <code>index</code>, <code>edit</code>, <code>update</code> y <code>destroy</code> en <code>PersonaController</code> e <code>InteresController</code>, además de escribir pruebas funcionales con Pest para validar permisos y formularios.</li>
+<li>Conceptos clave aplicados de la materia: Arquitectura MVC, mapeo objeto-relacional (ORM Eloquent), inyección de dependencias y programación orientada a objetos en PHP.</li>
+</ul>
+
+    </div>
+  </main>
+
+  <script>
+    const saved = localStorage.getItem("portfolio-theme");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme", next);
+    });
+  </script>
+</body>
+</html>
